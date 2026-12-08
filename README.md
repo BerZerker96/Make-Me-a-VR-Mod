@@ -116,14 +116,25 @@ in the VR panel. **Read it for:** anti-aliasing and upscaler problems.
    **from the same run**.
 4. **Before shipping:** run the checklists - Part 6 of the main guide and the end of `Invisible_Infill.pdf`.
 
-### 💬 A general prompt to use with the docs
+### 💬⚠️⚠️⚠️⚠️⚠️ A general prompt to use with the docs⚠️⚠️⚠️⚠️⚠️
 
 ```text
-Make me a vr mod for the game  (   ) use this vr mod base.zip and these docs for the framework and teh game exe file
-reverse engineer the game exe and reserch this game and engine look into any camera tools or cheat engine tables or engine decomps
-look into native stereo mode , if not possible implement sterero rebuild as teh default , and add same tick aer and normal aer modes
-make sure the vr panel works with gamepad and keybord , and reserch this game and style the vr panel based on the game ui and style and font
-dont use static adresses for the vr mod , make it version agnostic use scanners , make sure the vr mod supports all upscalers , and any vr headset and display canted tall wide and so on , real vr resloution and ratio and fov and ui and hud scale and full adaptive to any headset , and compatible with other vr and xr layers also always make sure the mod forces the game to run at windowed , also redo the readme to be for this game keep it simple and easy to understand, and make the mod one dxgi with a version.dll alternative and preconfigured vr config file in a mod folder and teh source in the source folder both in one zip file
+
+Make a VR mod for [GAME NAME] using the attached VR MOD BASE.zip, framework docs, and game .exe.
+
+Research the game and engine thoroughly—including existing camera tools, Cheat Engine tables, and engine decompilations—and reverse engineer the game executable to find camera, projection, and rendering hooks. Use pattern/signature scanners instead of hardcoded addresses so the mod stays version-agnostic.
+
+Check for a native stereoscopic 3D mode first; if unavailable, default to stereo rebuild based on the v2 doc and support both same-tick AER and standard AER modes. Design the in-game VR panel to match the game's UI style, color palette, and typography, with full keyboard and gamepad navigation.
+
+Make the mod adapt dynamically to any headset and display layout (canted, tall, wide, or standard), using true per-eye resolution, aspect ratio, FOV, and adjustable UI/HUD scaling. Ensure compatibility with all upscalers and external VR/XR layers, and force the game to launch in windowed mode.
+
+Package everything into a single .zip containing:
+
+A mod/ folder with the compiled mod (dxgi.dll plus a version.dll alternative) and a preconfigured VR config file
+
+A source/ folder with the full source code
+
+A clear, beginner-friendly README tailored specifically to this game
 
 Rules:
 
@@ -135,7 +146,7 @@ Rules:
 - Bump the version before building. Document every issue and fix in the docs.
 
 
-
+⚠️⚠️⚠️⚠️⚠️⚠️⚠️⚠️
 ```
 
 ---
@@ -145,6 +156,13 @@ Rules:
 ### Framework rules
 
 | | Rule |
+|---|---|
+| 🎛️ | The user has full control: no option, default or hotkey changes the user did not ask for. |
+| ⌨️ | No new hotkeys without a request. Everything else lives in the VR panel. |
+| 🔢 | Version bumped before every build. Every issue and fix goes into the changelog and the docs. |
+| 🧾 | Docs stay game-neutral: no game names, no other mods' names. Nothing gets deleted from the docs - old text is marked, not removed. |
+
+| | Stereo Rebuild Rules |
 |---|---|
 | 🎯 | **Main rule:** game TAA off + the mod's FXAA on. FXAA turns off only while DLSS / FSR runs (they anti-alias themselves). |
 | 🪶 | **FXAA costs at most 1 fps.** The simple FXAA 3.11 Console is used; the eye-blit time with FXAA on and off is read from the log. |
@@ -157,14 +175,6 @@ Rules:
 | 🔬 | **Proof first:** a pass exists only when the log says it ran. The lab binds exactly like the mod. Surfaces not at their depth are tested with a still **and** a moving head. |
 | 🛠️ | **Every shader** is compiled with the real Windows shader compiler before a release. |
 
-### Mod rules
-
-| | Rule |
-|---|---|
-| 🎛️ | The user has full control: no option, default or hotkey changes the user did not ask for. |
-| ⌨️ | No new hotkeys without a request. Everything else lives in the VR panel. |
-| 🔢 | Version bumped before every build. Every issue and fix goes into the changelog and the docs. |
-| 🧾 | Docs stay game-neutral: no game names, no other mods' names. Nothing gets deleted from the docs - old text is marked, not removed. |
 
 ---
 
