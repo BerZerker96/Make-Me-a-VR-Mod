@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="VR Mod Framework" width="100%">
+
+<img width="1493" height="640" alt="1796717052241" src="https://github.com/user-attachments/assets/e744c60e-87c9-490c-a42b-e069827ab6b7" />
+
 </p>
 
 <p align="center">
