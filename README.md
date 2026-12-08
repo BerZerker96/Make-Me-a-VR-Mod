@@ -120,7 +120,7 @@ in the VR panel. **Read it for:** anti-aliasing and upscaler problems.
 
 ```text
 
-Make a VR mod for [GAME NAME] using the attached VR MOD BASE.zip, framework docs, and game .exe.
+Make me a VR mod for [GAME NAME] using the attached VR MOD BASE.zip, framework docs, and game .exe.
 
 Research the game and engine thoroughly—including existing camera tools, Cheat Engine tables, and engine decompilations—and reverse engineer the game executable to find camera, projection, and rendering hooks. Use pattern/signature scanners instead of hardcoded addresses so the mod stays version-agnostic.
 
