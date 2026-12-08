@@ -119,11 +119,14 @@ in the VR panel. **Read it for:** anti-aliasing and upscaler problems.
 ### 💬 A general prompt to use with the docs
 
 ```text
-You are building (or upgrading) a VR mod for a flat PC game on the VR Mod Framework (XrBridge OpenXR host,
-vrkit VR panel, dxgi proxy). The main guide (VR_Mod_Framework_Guide.pdf) is the base; the other attached
-PDFs go deeper on one topic each - where they are newer, they win.
+Make me a vr mod for the game  (   ) use this vr mod base.zip and these docs for the framework and teh game exe file
+reverse engineer the game exe and reserch this game and engine look into any camera tools or cheat engine tables or engine decomps
+look into native stereo mode , if not possible implement sterero rebuild as teh default , and add same tick aer and normal aer modes
+make sure the vr panel works with gamepad and keybord , and reserch this game and style the vr panel based on the game ui and style and font
+dont use static adresses for the vr mod , make it version agnostic use scanners , make sure the vr mod supports all upscalers , and any vr headset and display canted tall wide and so on , real vr resloution and ratio and fov and ui and hud scale and full adaptive to any headset , and compatible with other vr and xr layers also always make sure the mod forces the game to run at windowed , also redo the readme to be for this game keep it simple and easy to understand, and make the mod one dxgi with a version.dll alternative and preconfigured vr config file in a mod folder and teh source in the source folder both in one zip file
 
 Rules:
+
 - Follow the docs' rules exactly. If a rule and my request conflict, ask me.
 - Do not change options, defaults or hotkeys on your own. I keep full control.
 - Every claim comes from code you read or a log line. A pass exists only when the log says it ran.
@@ -131,10 +134,8 @@ Rules:
 - Compile every shader with the real compiler before shipping.
 - Bump the version before building. Document every issue and fix in the docs.
 
-Task: <what you want - e.g. "add Stereo Rebuild to this mod" / "upgrade my recon to the current Stereo Rebuild" /
-"here are my logs, find why the frame rate drops">.
 
-Attached: the docs, the game's exe facts (API, camera, depth, UI passes), and my logs from one run.
+
 ```
 
 ---
